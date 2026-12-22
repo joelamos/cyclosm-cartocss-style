@@ -1,0 +1,100 @@
+[
+  {
+    "planet_osm_bicycle_routes": [
+      424.9,
+      81920
+    ],
+    "planet_osm_bicycle_routes_single": [
+      429.6,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      416.5,
+      8192
+    ]
+  },
+  {
+    "planet_osm_bicycle_routes_single": [
+      349.8,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      374.6,
+      8192
+    ],
+    "planet_osm_bicycle_routes": [
+      255.0,
+      81920
+    ]
+  },
+  {
+    "planet_osm_bicycle_routes": [
+      248.8,
+      81920
+    ],
+    "planet_osm_bicycle_routes_single": [
+      301.9,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      370.2,
+      8192
+    ]
+  },
+  {
+    "planet_osm_bicycle_routes_single": [
+      385.8,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      532.1,
+      8192
+    ],
+    "planet_osm_bicycle_routes": [
+      353.6,
+      81920
+    ]
+  },
+  {
+    "planet_osm_bicycle_routes": [
+      293.3,
+      81920
+    ],
+    "planet_osm_bicycle_routes_single": [
+      309.8,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      382.4,
+      8192
+    ]
+  },
+  {
+    "planet_osm_bicycle_routes_single": [
+      308.2,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      407.1,
+      8192
+    ],
+    "planet_osm_bicycle_routes": [
+      253.2,
+      81920
+    ]
+  },
+  {
+    "planet_osm_bicycle_routes": [
+      249.7,
+      81920
+    ],
+    "planet_osm_bicycle_routes_single": [
+      303.8,
+      81920
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      369.1,
+      8192
+    ]
+  }
+]

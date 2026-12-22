@@ -1,0 +1,16 @@
+[
+  {
+    "planet_osm_bicycle_routes": [
+      46.2,
+      8192
+    ],
+    "planet_osm_bicycle_routes_single": [
+      28.8,
+      8192
+    ],
+    "planet_osm_bicycle_routes_multi": [
+      33.9,
+      8192
+    ]
+  }
+]
